@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Dashboard</title>
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="dashboard">
+        <button id="themeToggle">Toggle Dark Mode</button>
+        
+        <div class="card">
+            <h3>Project Status</h3>
+            <div class="progress-bar"><div id="progress" style="width: 45%;"></div></div>
+            <button onclick="updateProgress()">Complete Task</button>
+        </div>
+
+        <div class="card">
+            <h3>Activity Feed</h3>
+            <ul id="activityFeed"><li>No data yet...</li></ul>
+            <button onclick="fetchActivities()">Load Latest Data</button>
+        </div>
+
+        <button id="openModal">Give Feedback</button>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <textarea id="feedbackText" placeholder="Min 10 characters..."></textarea>
+            <button onclick="submitFeedback()">Submit</button>
+        </div>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
